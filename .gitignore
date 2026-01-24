@@ -175,3 +175,10 @@ HyperRobotServer/obj/Debug/net8.0/EndpointInfo/HyperRobotServer.OpenApiFiles.cac
 HyperRobotServer/obj/Debug/net8.0/ref/HyperRobotServer.dll
 HyperRobotServer/obj/Debug/net8.0/refint/HyperRobotServer.dll
 HyperRobotServer/Properties/launchSettings.json
+*.vsidx
+HyperRobotServer/obj/Debug/net9.0/
+HyperRobotServer/bin/Debug/net9.0/
+obj/
+appsettings.Development.json
+appsettings.json
+Properties/launchSettings.json
